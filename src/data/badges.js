@@ -1,0 +1,18 @@
+export const BADGES = [
+  { id: 'first-word',     name: 'Erste Worte',          desc: 'First correct answer',               icon: '🌱' },
+  { id: 'grammar-kenner', name: 'Grammatik-Kenner',      desc: 'Finish your first grammar lesson',   icon: '📚' },
+  { id: 'three-in-row',   name: 'Drei in Folge',         desc: '3 correct answers in a row',         icon: '🔥' },
+  { id: 'perfect',        name: 'Perfekt!',              desc: 'Get 10/10 first try',                icon: '🎯' },
+  { id: 'lesson-a1-1',    name: 'Lektion 1',             desc: 'Complete "Hallo!"',                  icon: '🏆' },
+  { id: 'lesson-a1-2',    name: 'Lektion 2',             desc: 'Complete "Zahlen & Alter"',          icon: '🎖️' },
+  { id: 'lesson-a1-3',    name: 'Lektion 3',             desc: 'Complete "Meine Familie"',           icon: '👨‍👩‍👧' },
+  { id: 'lesson-a1-4',    name: 'Lektion 4',             desc: 'Complete "Farben"',                  icon: '🎨' },
+  { id: 'lesson-a1-5',    name: 'Lektion 5',             desc: 'Complete "Die Woche"',               icon: '📅' },
+  { id: 'lesson-a1-6',    name: 'Lektion 6',             desc: 'Complete "Haben"',                   icon: '✋' },
+  { id: 'lesson-a1-7',    name: 'Lektion 7',             desc: 'Complete "In der Schule"',           icon: '🎒' },
+  { id: 'lesson-a1-8',    name: 'Lektion 8',             desc: 'Complete "Essen & Trinken"',         icon: '🍞' },
+  { id: 'level-up',       name: 'Aufsteiger',            desc: 'Reach level 2',                      icon: '⭐' },
+  { id: 'curious',        name: 'Wissbegierig',          desc: 'Ask the tutor a question',           icon: '🤔' },
+  { id: 'review-pro',     name: 'Wiederholungs-Profi',   desc: 'Complete a review session',          icon: '🔁' },
+  { id: 'sprachbad',      name: 'Sprachbad',             desc: 'Complete your first immersion scene',icon: '🌊' },
+]

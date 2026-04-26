@@ -1,0 +1,2873 @@
+[
+  {
+    "id": "a1-1",
+    "number": 1,
+    "level": "A1",
+    "title": "Hallo!",
+    "subtitle": "Greetings & introducing yourself",
+    "description": "Learn how to say hi, share your name, and tell people where you're from.",
+    "grammar": [
+      {
+        "heading": "Greetings",
+        "body": "German has different ways to say hello depending on the time of day. Here are the most common ones:",
+        "examples": [
+          {
+            "de": "Hallo!",
+            "en": "Hi! (any time, casual)"
+          },
+          {
+            "de": "Guten Morgen!",
+            "en": "Good morning!"
+          },
+          {
+            "de": "Guten Tag!",
+            "en": "Good day! (the standard \"hello\")"
+          },
+          {
+            "de": "Guten Abend!",
+            "en": "Good evening!"
+          },
+          {
+            "de": "Tschüss!",
+            "en": "Bye! (casual)"
+          },
+          {
+            "de": "Auf Wiedersehen!",
+            "en": "Goodbye (formal/polite)"
+          }
+        ]
+      },
+      {
+        "heading": "What is a pronoun?",
+        "body": "In English, words like I, you, he, she, we are called PRONOUNS. They take the place of a name. Instead of 'Anna is tired,' you can say 'She is tired.' German has pronouns too:",
+        "examples": [
+          {
+            "de": "ich",
+            "en": "I"
+          },
+          {
+            "de": "du",
+            "en": "you (one friend)"
+          },
+          {
+            "de": "er",
+            "en": "he"
+          },
+          {
+            "de": "sie",
+            "en": "she"
+          },
+          {
+            "de": "es",
+            "en": "it"
+          },
+          {
+            "de": "wir",
+            "en": "we"
+          },
+          {
+            "de": "ihr",
+            "en": "you (a group, like 'y'all')"
+          },
+          {
+            "de": "sie / Sie",
+            "en": "they / You (formal, capital S)"
+          }
+        ]
+      },
+      {
+        "heading": "Verb conjugation",
+        "body": "In English, verbs change depending on who does the action: I am, you are, he is. That's CONJUGATION. German does this even more. Here is sein (to be):",
+        "examples": [
+          {
+            "de": "ich bin",
+            "en": "I am"
+          },
+          {
+            "de": "du bist",
+            "en": "you are"
+          },
+          {
+            "de": "er / sie / es ist",
+            "en": "he / she / it is"
+          },
+          {
+            "de": "wir sind",
+            "en": "we are"
+          },
+          {
+            "de": "ihr seid",
+            "en": "y'all are"
+          },
+          {
+            "de": "sie / Sie sind",
+            "en": "they / You (formal) are"
+          }
+        ],
+        "tip": "bin, bist, ist, sind, seid, sind. Say them out loud. This is THE most important verb in German."
+      },
+      {
+        "heading": "The verb heißen (to be called)",
+        "body": "To say your name in German, you don't say 'my name is', you say 'I am called' using heißen:",
+        "examples": [
+          {
+            "de": "ich heiße",
+            "en": "I'm called / My name is"
+          },
+          {
+            "de": "du heißt",
+            "en": "your name is (casual)"
+          },
+          {
+            "de": "er / sie heißt",
+            "en": "his / her name is"
+          },
+          {
+            "de": "wir heißen",
+            "en": "our names are"
+          }
+        ],
+        "tip": "The letter ß is called 'eszett' and sounds like 'ss'. So 'heißen' = 'heissen'."
+      },
+      {
+        "heading": "Formal vs. casual: du vs. Sie",
+        "body": "Big German rule! When you talk to someone, you pick one of two words for 'you':",
+        "examples": [
+          {
+            "de": "du",
+            "en": "for friends, classmates, kids, family"
+          },
+          {
+            "de": "Sie",
+            "en": "for adults you don't know, teachers, strangers, shopkeepers"
+          }
+        ],
+        "tip": "When in doubt with an adult, use Sie. Sie is ALWAYS capitalized when it means 'you (formal)'."
+      },
+      {
+        "heading": "Ready?",
+        "body": "You've got the basics. Time to practice with 10 exercises. Don't worry about perfection, you can retry anything you miss. Viel Spaß!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "What does \"Guten Morgen!\" mean?",
+        "options": [
+          "Good morning!",
+          "Good night!",
+          "Good evening!",
+          "Goodbye!"
+        ],
+        "correct": 0,
+        "concept": "greetings"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Ich",
+        "sentenceAfter": "Max.",
+        "options": [
+          "heiße",
+          "heißt",
+          "heißen",
+          "bist"
+        ],
+        "correct": 0,
+        "hint": "Which form of \"heißen\" goes with \"ich\"?",
+        "concept": "heissen"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Ich komme aus Berlin.",
+        "wordBank": [
+          "from",
+          "Berlin",
+          "come",
+          "I",
+          "am",
+          "go",
+          "to"
+        ],
+        "correct": [
+          "I",
+          "come",
+          "from",
+          "Berlin"
+        ],
+        "concept": "kommen-aus"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match each pronoun to the correct form of \"sein\" (to be):",
+        "leftHeader": "Pronoun",
+        "rightHeader": "Form of \"sein\"",
+        "pairs": [
+          {
+            "left": "ich",
+            "right": "bin"
+          },
+          {
+            "left": "du",
+            "right": "bist"
+          },
+          {
+            "left": "er",
+            "right": "ist"
+          },
+          {
+            "left": "wir",
+            "right": "sind"
+          }
+        ],
+        "concept": "sein"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and select what you hear:",
+        "audio": "Wie heißt du?",
+        "options": [
+          {
+            "text": "Wie heißt du?",
+            "translation": "What's your name? (casual)"
+          },
+          {
+            "text": "Wie geht es dir?",
+            "translation": "How are you?"
+          },
+          {
+            "text": "Woher kommst du?",
+            "translation": "Where are you from?"
+          },
+          {
+            "text": "Wer bist du?",
+            "translation": "Who are you?"
+          }
+        ],
+        "correct": 0,
+        "concept": "question-names"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German:",
+        "english": "My name is Anna.",
+        "wordBank": [
+          "Ich",
+          "heiße",
+          "Anna",
+          "bin",
+          "ist",
+          "du",
+          "mein"
+        ],
+        "correct": [
+          "Ich",
+          "heiße",
+          "Anna"
+        ],
+        "hint": "In German you say \"I am called...\" not \"My name is...\"",
+        "concept": "heissen"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which pronoun means \"we\"?",
+        "options": [
+          "ihr",
+          "wir",
+          "sie",
+          "du"
+        ],
+        "correct": 1,
+        "concept": "pronouns"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Choose the correct verb form:",
+        "sentenceBefore": "Du",
+        "sentenceAfter": "sehr nett.",
+        "options": [
+          "bist",
+          "bin",
+          "ist",
+          "seid"
+        ],
+        "correct": 0,
+        "hint": "\"Du\" takes which form of \"sein\"?",
+        "concept": "sein"
+      },
+      {
+        "type": "formality",
+        "prompt": "You're meeting your friend's grandmother for the first time. How should you greet her?",
+        "options": [
+          {
+            "text": "Hallo!",
+            "label": "Very casual"
+          },
+          {
+            "text": "Guten Tag!",
+            "label": "Polite and appropriate"
+          },
+          {
+            "text": "Hi!",
+            "label": "Very casual"
+          },
+          {
+            "text": "Tschüss!",
+            "label": "This means \"bye\"!"
+          }
+        ],
+        "correct": 1,
+        "explanation": "With adults you don't know well, \"Guten Tag!\" is respectful. Save \"Hallo!\" for friends and kids.",
+        "concept": "du-sie"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Mia",
+            "line": "Hallo! Wie heißt du?"
+          },
+          {
+            "speaker": "Lukas",
+            "line": "Ich ___ Lukas. Und du?",
+            "isBlank": true
+          },
+          {
+            "speaker": "Mia",
+            "line": "Ich heiße Mia. Woher kommst du?"
+          },
+          {
+            "speaker": "Lukas",
+            "line": "Ich komme aus Hamburg."
+          }
+        ],
+        "options": [
+          "heiße",
+          "heißt",
+          "bist",
+          "sind"
+        ],
+        "correct": 0,
+        "concept": "heissen"
+      }
+    ]
+  },
+  {
+    "id": "a1-2",
+    "number": 2,
+    "level": "A1",
+    "title": "Zahlen & Alter",
+    "subtitle": "Numbers and how old you are",
+    "description": "Count from zero to one hundred, and learn how to ask and answer about age.",
+    "grammar": [
+      {
+        "heading": "Numbers 0 to 10",
+        "body": "Let's start small. Just like 'one, two, three' in English, German has its own counting words. A few sound close to English, others are totally different.",
+        "examples": [
+          {
+            "de": "null",
+            "en": "0"
+          },
+          {
+            "de": "eins",
+            "en": "1"
+          },
+          {
+            "de": "zwei",
+            "en": "2"
+          },
+          {
+            "de": "drei",
+            "en": "3"
+          },
+          {
+            "de": "vier",
+            "en": "4"
+          },
+          {
+            "de": "fünf",
+            "en": "5"
+          },
+          {
+            "de": "sechs",
+            "en": "6"
+          },
+          {
+            "de": "sieben",
+            "en": "7"
+          },
+          {
+            "de": "acht",
+            "en": "8"
+          },
+          {
+            "de": "neun",
+            "en": "9"
+          },
+          {
+            "de": "zehn",
+            "en": "10"
+          }
+        ],
+        "tip": "Notice 'drei' sounds like 'three' and 'acht' sounds a bit like 'eight'. English and German share a common ancestor."
+      },
+      {
+        "heading": "Numbers 11 to 20",
+        "body": "These are the 'teens'. German mostly adds '-zehn' (ten) at the end. Two special cases: 11 and 12 are their own words.",
+        "examples": [
+          {
+            "de": "elf",
+            "en": "11 (special)"
+          },
+          {
+            "de": "zwölf",
+            "en": "12 (special)"
+          },
+          {
+            "de": "dreizehn",
+            "en": "13 (drei + zehn)"
+          },
+          {
+            "de": "vierzehn",
+            "en": "14"
+          },
+          {
+            "de": "fünfzehn",
+            "en": "15"
+          },
+          {
+            "de": "sechzehn",
+            "en": "16 (drops the s)"
+          },
+          {
+            "de": "siebzehn",
+            "en": "17 (drops the -en)"
+          },
+          {
+            "de": "achtzehn",
+            "en": "18"
+          },
+          {
+            "de": "neunzehn",
+            "en": "19"
+          },
+          {
+            "de": "zwanzig",
+            "en": "20"
+          }
+        ],
+        "tip": "Two tricky ones: sechzehn (not sechszehn) and siebzehn (not siebenzehn)."
+      },
+      {
+        "heading": "Numbers 21+ (the backward trick)",
+        "body": "Here is where German gets weird and fun. For numbers like 21, 35, 47, Germans say them BACKWARDS. Instead of 'twenty-one', they say 'one-and-twenty'.",
+        "examples": [
+          {
+            "de": "einundzwanzig",
+            "en": "21 = eins + und (and) + zwanzig"
+          },
+          {
+            "de": "zweiundzwanzig",
+            "en": "22 = two-and-twenty"
+          },
+          {
+            "de": "fünfunddreißig",
+            "en": "35 = five-and-thirty"
+          },
+          {
+            "de": "siebenundvierzig",
+            "en": "47 = seven-and-forty"
+          }
+        ],
+        "tip": "Ones digit comes FIRST, then 'und', then the tens. So 42 = zweiundvierzig, not vierzigundzwei."
+      },
+      {
+        "heading": "The tens: 30, 40, 50...",
+        "body": "The word for 20 is zwanzig. From 30 onwards most follow: number + 'zig'. One exception: 30 ends in 'ßig'.",
+        "examples": [
+          {
+            "de": "dreißig",
+            "en": "30 (special, ends in -ßig)"
+          },
+          {
+            "de": "vierzig",
+            "en": "40"
+          },
+          {
+            "de": "fünfzig",
+            "en": "50"
+          },
+          {
+            "de": "sechzig",
+            "en": "60"
+          },
+          {
+            "de": "siebzig",
+            "en": "70"
+          },
+          {
+            "de": "achtzig",
+            "en": "80"
+          },
+          {
+            "de": "neunzig",
+            "en": "90"
+          },
+          {
+            "de": "hundert",
+            "en": "100"
+          }
+        ]
+      },
+      {
+        "heading": "Asking and telling age",
+        "body": "In German, you do not 'have' an age. You ARE a certain age, using sein from Lesson 1.",
+        "examples": [
+          {
+            "de": "Wie alt bist du?",
+            "en": "How old are you? (casual)"
+          },
+          {
+            "de": "Wie alt sind Sie?",
+            "en": "How old are you? (formal)"
+          },
+          {
+            "de": "Ich bin 13 Jahre alt.",
+            "en": "I'm 13 years old."
+          },
+          {
+            "de": "Ich bin zwölf.",
+            "en": "I'm twelve. (short)"
+          },
+          {
+            "de": "Er ist fünfzehn Jahre alt.",
+            "en": "He's 15 years old."
+          }
+        ],
+        "tip": "Jahre = years. You can drop 'Jahre alt' casually: 'Ich bin dreizehn'."
+      },
+      {
+        "heading": "Ready to practice?",
+        "body": "You just learned to count to 100 and talk about age. Time for 10 exercises. Los geht's!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "What number is \"sieben\"?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correct": 1,
+        "concept": "numbers-0-20"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match the number words to their digits:",
+        "leftHeader": "German",
+        "rightHeader": "Number",
+        "pairs": [
+          {
+            "left": "drei",
+            "right": "3"
+          },
+          {
+            "left": "neun",
+            "right": "9"
+          },
+          {
+            "left": "zwölf",
+            "right": "12"
+          },
+          {
+            "left": "zwanzig",
+            "right": "20"
+          }
+        ],
+        "concept": "numbers-0-20"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick the number you hear:",
+        "audio": "fünfzehn",
+        "options": [
+          {
+            "text": "fünf",
+            "translation": "5"
+          },
+          {
+            "text": "fünfzig",
+            "translation": "50"
+          },
+          {
+            "text": "fünfzehn",
+            "translation": "15"
+          },
+          {
+            "text": "fünfundzwanzig",
+            "translation": "25"
+          }
+        ],
+        "correct": 2,
+        "hint": "Listen for the 'zehn' ending.",
+        "concept": "numbers-0-20"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Ich bin",
+        "sentenceAfter": "Jahre alt.",
+        "options": [
+          "dreizehn",
+          "dreizig",
+          "dreißig",
+          "drei zehn"
+        ],
+        "correct": 0,
+        "hint": "\"thirteen\" = \"three\" + \"ten\" joined.",
+        "concept": "numbers-0-20"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which is the correct way to say \"21\" in German?",
+        "options": [
+          "zwanzigundeins",
+          "einundzwanzig",
+          "zwanzigeins",
+          "einzwanzig"
+        ],
+        "correct": 1,
+        "explanation": "Ones digit first: ein (1) + und + zwanzig (20).",
+        "concept": "numbers-backward"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Meine Schwester ist fünfzehn Jahre alt.",
+        "wordBank": [
+          "My",
+          "sister",
+          "is",
+          "brother",
+          "years",
+          "old",
+          "fifteen",
+          "fifty",
+          "am"
+        ],
+        "correct": [
+          "My",
+          "sister",
+          "is",
+          "fifteen",
+          "years",
+          "old"
+        ],
+        "concept": "age"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German (casual):",
+        "english": "How old are you?",
+        "wordBank": [
+          "Wie",
+          "alt",
+          "bist",
+          "du",
+          "sind",
+          "Sie",
+          "ist",
+          "er"
+        ],
+        "correct": [
+          "Wie",
+          "alt",
+          "bist",
+          "du"
+        ],
+        "hint": "Casual \"you\" = du. Which form of sein goes with du?",
+        "concept": "age-question"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick the sentence:",
+        "audio": "Ich bin achtundzwanzig.",
+        "options": [
+          {
+            "text": "Ich bin achtundzwanzig.",
+            "translation": "I'm 28."
+          },
+          {
+            "text": "Ich bin zweiundachtzig.",
+            "translation": "I'm 82."
+          },
+          {
+            "text": "Ich bin achtzehn.",
+            "translation": "I'm 18."
+          },
+          {
+            "text": "Ich bin achtzig.",
+            "translation": "I'm 80."
+          }
+        ],
+        "correct": 0,
+        "concept": "numbers-backward"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "What is \"56\" in German?",
+        "sentenceBefore": "56 =",
+        "sentenceAfter": "",
+        "options": [
+          "sechsundfünfzig",
+          "fünfundsechzig",
+          "fünfzigsechs",
+          "sechsundfünfzehn"
+        ],
+        "correct": 0,
+        "hint": "Ones first, then \"und\", then tens. 6 + und + 50.",
+        "concept": "numbers-backward"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "line": "Hallo! Wie alt bist du?"
+          },
+          {
+            "speaker": "Tim",
+            "line": "Ich ___ vierzehn Jahre alt. Und du?",
+            "isBlank": true
+          },
+          {
+            "speaker": "Anna",
+            "line": "Ich bin dreizehn."
+          }
+        ],
+        "options": [
+          "bin",
+          "bist",
+          "ist",
+          "sind"
+        ],
+        "correct": 0,
+        "hint": "\"Ich\" takes which form of sein?",
+        "concept": "sein"
+      }
+    ]
+  },
+  {
+    "id": "a1-3",
+    "number": 3,
+    "level": "A1",
+    "title": "Meine Familie",
+    "subtitle": "Talking about your family",
+    "description": "Learn family vocabulary, how German nouns have genders (der/die/das), and how to say 'my'.",
+    "grammar": [
+      {
+        "heading": "Family members",
+        "body": "Let's meet the family. Each German noun always comes with its article ('der', 'die', or 'das'), which tells you its gender. Learn each word together with its article.",
+        "examples": [
+          {
+            "de": "die Mutter",
+            "en": "the mother"
+          },
+          {
+            "de": "der Vater",
+            "en": "the father"
+          },
+          {
+            "de": "die Schwester",
+            "en": "the sister"
+          },
+          {
+            "de": "der Bruder",
+            "en": "the brother"
+          },
+          {
+            "de": "die Oma",
+            "en": "the grandma"
+          },
+          {
+            "de": "der Opa",
+            "en": "the grandpa"
+          },
+          {
+            "de": "die Eltern",
+            "en": "the parents (always plural)"
+          },
+          {
+            "de": "das Kind",
+            "en": "the child"
+          }
+        ]
+      },
+      {
+        "heading": "Why do nouns have genders?",
+        "body": "In English, 'the' is just 'the'. In German, every noun gets a gender: masculine (der), feminine (die), or neuter (das). No neat rule for guessing, so memorize each noun WITH its article.",
+        "examples": [
+          {
+            "de": "der Vater",
+            "en": "masculine"
+          },
+          {
+            "de": "die Mutter",
+            "en": "feminine"
+          },
+          {
+            "de": "das Kind",
+            "en": "neuter"
+          }
+        ],
+        "tip": "Don't stress about gender. Even advanced learners get it wrong. Memorize the article as part of the word."
+      },
+      {
+        "heading": "Introducing people with \"Das ist...\"",
+        "body": "\"Das ist...\" means \"This is...\" or \"That is...\". The easiest way to introduce people.",
+        "examples": [
+          {
+            "de": "Das ist Anna.",
+            "en": "That is Anna."
+          },
+          {
+            "de": "Das ist meine Mutter.",
+            "en": "That is my mother."
+          },
+          {
+            "de": "Das ist mein Bruder.",
+            "en": "That is my brother."
+          },
+          {
+            "de": "Das ist mein Opa.",
+            "en": "That is my grandpa."
+          }
+        ]
+      },
+      {
+        "heading": "Saying \"my\" — mein or meine?",
+        "body": "German has two forms for 'my', depending on the noun's gender:",
+        "examples": [
+          {
+            "de": "mein Vater",
+            "en": "my father (masculine → mein)"
+          },
+          {
+            "de": "mein Bruder",
+            "en": "my brother (masculine → mein)"
+          },
+          {
+            "de": "mein Kind",
+            "en": "my child (neuter → mein)"
+          },
+          {
+            "de": "meine Mutter",
+            "en": "my mother (feminine → meine)"
+          },
+          {
+            "de": "meine Schwester",
+            "en": "my sister (feminine → meine)"
+          },
+          {
+            "de": "meine Eltern",
+            "en": "my parents (plural → meine)"
+          }
+        ],
+        "tip": "Quick rule: mein with der/das nouns. meine with die nouns and plurals."
+      },
+      {
+        "heading": "Putting it together",
+        "body": "Now you can introduce your family. A few sentences to sit with:",
+        "examples": [
+          {
+            "de": "Das ist meine Familie.",
+            "en": "This is my family."
+          },
+          {
+            "de": "Meine Mutter heißt Sara.",
+            "en": "My mother is called Sara."
+          },
+          {
+            "de": "Mein Vater ist nett.",
+            "en": "My father is nice."
+          },
+          {
+            "de": "Meine Oma ist 72 Jahre alt.",
+            "en": "My grandma is 72 years old."
+          }
+        ],
+        "tip": "Your old verbs are still here: heißen, sein. You're stacking pieces, not starting over."
+      },
+      {
+        "heading": "Ready?",
+        "body": "Ten exercises on family vocabulary, gender, and mein/meine. Los geht's!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "What does \"Bruder\" mean?",
+        "options": [
+          "sister",
+          "brother",
+          "father",
+          "grandfather"
+        ],
+        "correct": 1,
+        "concept": "family-vocab"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match each English word to its German form (with article):",
+        "leftHeader": "English",
+        "rightHeader": "Deutsch",
+        "pairs": [
+          {
+            "left": "mother",
+            "right": "die Mutter"
+          },
+          {
+            "left": "father",
+            "right": "der Vater"
+          },
+          {
+            "left": "child",
+            "right": "das Kind"
+          },
+          {
+            "left": "grandpa",
+            "right": "der Opa"
+          }
+        ],
+        "concept": "family-vocab"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which is correct for \"mother\"?",
+        "options": [
+          "der Mutter",
+          "die Mutter",
+          "das Mutter",
+          "den Mutter"
+        ],
+        "correct": 1,
+        "explanation": "Mutter is feminine, so it takes die. Always learn the article with the noun.",
+        "concept": "noun-genders"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Das ist",
+        "sentenceAfter": "Vater.",
+        "options": [
+          "mein",
+          "meine",
+          "meins",
+          "meiner"
+        ],
+        "correct": 0,
+        "hint": "Vater is masculine (der Vater). Masculine takes \"mein\".",
+        "concept": "mein-meine"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Das ist",
+        "sentenceAfter": "Schwester.",
+        "options": [
+          "mein",
+          "meine",
+          "meins",
+          "meiner"
+        ],
+        "correct": 1,
+        "hint": "Schwester is feminine (die Schwester). Feminine takes \"meine\".",
+        "concept": "mein-meine"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick what you hear:",
+        "audio": "Meine Eltern sind nett.",
+        "options": [
+          {
+            "text": "Meine Eltern sind nett.",
+            "translation": "My parents are nice."
+          },
+          {
+            "text": "Mein Vater ist nett.",
+            "translation": "My father is nice."
+          },
+          {
+            "text": "Meine Oma ist alt.",
+            "translation": "My grandma is old."
+          },
+          {
+            "text": "Mein Bruder ist klein.",
+            "translation": "My brother is small."
+          }
+        ],
+        "correct": 0,
+        "concept": "family-vocab"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Mein Bruder heißt Tim.",
+        "wordBank": [
+          "My",
+          "sister",
+          "brother",
+          "is",
+          "called",
+          "Tim",
+          "am",
+          "named"
+        ],
+        "correct": [
+          "My",
+          "brother",
+          "is",
+          "called",
+          "Tim"
+        ],
+        "concept": "mein-meine"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German:",
+        "english": "That is my grandma.",
+        "wordBank": [
+          "Das",
+          "ist",
+          "meine",
+          "mein",
+          "Oma",
+          "Opa",
+          "heißt",
+          "bin"
+        ],
+        "correct": [
+          "Das",
+          "ist",
+          "meine",
+          "Oma"
+        ],
+        "hint": "Oma is feminine (die Oma), so \"my\" becomes meine.",
+        "concept": "das-ist"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which word means \"parents\"?",
+        "options": [
+          "Kinder",
+          "Eltern",
+          "Geschwister",
+          "Familie"
+        ],
+        "correct": 1,
+        "explanation": "\"Eltern\" means parents and is always plural in German.",
+        "concept": "family-vocab"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Mia",
+            "line": "Wer ist das?"
+          },
+          {
+            "speaker": "Ben",
+            "line": "Das ist meine Schwester. Sie ___ Lena.",
+            "isBlank": true
+          },
+          {
+            "speaker": "Mia",
+            "line": "Schön dich kennenzulernen, Lena!"
+          }
+        ],
+        "options": [
+          "heißt",
+          "heißen",
+          "ist",
+          "bist"
+        ],
+        "correct": 0,
+        "hint": "\"Sie\" (she) takes which form of heißen?",
+        "concept": "heissen"
+      }
+    ]
+  },
+  {
+    "id": "a1-4",
+    "number": 4,
+    "level": "A1",
+    "title": "Farben",
+    "subtitle": "Colors and describing things",
+    "description": "Learn the colors and describe what's around you.",
+    "grammar": [
+      {
+        "heading": "The colors",
+        "body": "Colors in German are easy to learn. A few even sound like English! Just remember: you use them the same way as any other describing word.",
+        "examples": [
+          {
+            "de": "rot",
+            "en": "red"
+          },
+          {
+            "de": "blau",
+            "en": "blue"
+          },
+          {
+            "de": "gelb",
+            "en": "yellow"
+          },
+          {
+            "de": "grün",
+            "en": "green"
+          },
+          {
+            "de": "orange",
+            "en": "orange"
+          },
+          {
+            "de": "lila",
+            "en": "purple"
+          },
+          {
+            "de": "rosa",
+            "en": "pink"
+          },
+          {
+            "de": "schwarz",
+            "en": "black"
+          },
+          {
+            "de": "weiß",
+            "en": "white"
+          },
+          {
+            "de": "braun",
+            "en": "brown"
+          },
+          {
+            "de": "grau",
+            "en": "gray"
+          }
+        ],
+        "tip": "Notice: braun (brown), grün (green), blau (blue), rot (red) all sound like English cousins. Easy wins."
+      },
+      {
+        "heading": "Saying what color something is",
+        "body": "To say something IS a color, use the verb sein you already know. Pattern: [thing] + ist + [color].",
+        "examples": [
+          {
+            "de": "Das Auto ist rot.",
+            "en": "The car is red."
+          },
+          {
+            "de": "Das Haus ist weiß.",
+            "en": "The house is white."
+          },
+          {
+            "de": "Der Ball ist blau.",
+            "en": "The ball is blue."
+          },
+          {
+            "de": "Die Blume ist gelb.",
+            "en": "The flower is yellow."
+          }
+        ],
+        "tip": "You don't change the color word here. 'rot' stays 'rot' whether the noun is der, die, or das."
+      },
+      {
+        "heading": "Some new objects",
+        "body": "Here are some everyday things to describe. Remember: learn each one with its article.",
+        "examples": [
+          {
+            "de": "das Auto",
+            "en": "the car"
+          },
+          {
+            "de": "das Haus",
+            "en": "the house"
+          },
+          {
+            "de": "das Buch",
+            "en": "the book"
+          },
+          {
+            "de": "der Ball",
+            "en": "the ball"
+          },
+          {
+            "de": "die Blume",
+            "en": "the flower"
+          },
+          {
+            "de": "der Apfel",
+            "en": "the apple"
+          },
+          {
+            "de": "der Himmel",
+            "en": "the sky"
+          },
+          {
+            "de": "der Baum",
+            "en": "the tree"
+          }
+        ]
+      },
+      {
+        "heading": "Asking about color",
+        "body": "To ask what color something is: \"Welche Farbe hat...?\" (literally \"Which color has...?\"). The word Farbe means color.",
+        "examples": [
+          {
+            "de": "Welche Farbe hat der Apfel?",
+            "en": "What color is the apple?"
+          },
+          {
+            "de": "Der Apfel ist rot.",
+            "en": "The apple is red."
+          },
+          {
+            "de": "Welche Farbe hat der Himmel?",
+            "en": "What color is the sky?"
+          },
+          {
+            "de": "Der Himmel ist blau.",
+            "en": "The sky is blue."
+          }
+        ],
+        "tip": "German says 'which color HAS' instead of 'which color IS'. Just memorize the phrase."
+      },
+      {
+        "heading": "My favorite color",
+        "body": "Lieblings- is a handy German prefix. Stick it on any noun and it means 'favorite'. Lieblingsfarbe = favorite color.",
+        "examples": [
+          {
+            "de": "Meine Lieblingsfarbe ist blau.",
+            "en": "My favorite color is blue."
+          },
+          {
+            "de": "Was ist deine Lieblingsfarbe?",
+            "en": "What is your favorite color? (casual)"
+          },
+          {
+            "de": "Meine Lieblingsfarbe ist grün.",
+            "en": "My favorite color is green."
+          }
+        ],
+        "tip": "deine = your (casual, with die nouns). Farbe is die Farbe, so 'your color' = deine Farbe."
+      },
+      {
+        "heading": "Ready?",
+        "body": "Ten exercises on colors, objects, and describing what you see. Los geht's!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "What color is \"rot\"?",
+        "options": [
+          "blue",
+          "red",
+          "green",
+          "yellow"
+        ],
+        "correct": 1,
+        "concept": "colors"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match the colors:",
+        "leftHeader": "Deutsch",
+        "rightHeader": "English",
+        "pairs": [
+          {
+            "left": "grün",
+            "right": "green"
+          },
+          {
+            "left": "gelb",
+            "right": "yellow"
+          },
+          {
+            "left": "schwarz",
+            "right": "black"
+          },
+          {
+            "left": "weiß",
+            "right": "white"
+          }
+        ],
+        "concept": "colors"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Das Auto",
+        "sentenceAfter": "blau.",
+        "options": [
+          "ist",
+          "bist",
+          "sind",
+          "bin"
+        ],
+        "correct": 0,
+        "hint": "\"Das Auto\" (neuter, singular) takes which form of sein?",
+        "concept": "color-sentences"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "What does \"der Himmel\" mean?",
+        "options": [
+          "the tree",
+          "the sky",
+          "the house",
+          "the ball"
+        ],
+        "correct": 1,
+        "concept": "objects-vocab"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Die Blume ist rot.",
+        "wordBank": [
+          "The",
+          "flower",
+          "is",
+          "are",
+          "red",
+          "blue",
+          "book"
+        ],
+        "correct": [
+          "The",
+          "flower",
+          "is",
+          "red"
+        ],
+        "concept": "color-sentences"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German:",
+        "english": "The book is green.",
+        "wordBank": [
+          "Das",
+          "Der",
+          "Buch",
+          "Ball",
+          "ist",
+          "sind",
+          "grün",
+          "rot"
+        ],
+        "correct": [
+          "Das",
+          "Buch",
+          "ist",
+          "grün"
+        ],
+        "hint": "Buch is neuter (das Buch).",
+        "concept": "color-sentences"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick what you hear:",
+        "audio": "Mein Auto ist schwarz.",
+        "options": [
+          {
+            "text": "Mein Auto ist schwarz.",
+            "translation": "My car is black."
+          },
+          {
+            "text": "Meine Blume ist rot.",
+            "translation": "My flower is red."
+          },
+          {
+            "text": "Mein Haus ist weiß.",
+            "translation": "My house is white."
+          },
+          {
+            "text": "Mein Ball ist blau.",
+            "translation": "My ball is blue."
+          }
+        ],
+        "correct": 0,
+        "concept": "color-sentences"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Meine",
+        "sentenceAfter": "ist blau.",
+        "options": [
+          "Lieblingsfarbe",
+          "Lieblingsfach",
+          "Familie",
+          "Schwester"
+        ],
+        "correct": 0,
+        "hint": "Lieblings- means \"favorite\". Which word means color?",
+        "concept": "favorite-color"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which is the color \"purple\"?",
+        "options": [
+          "grau",
+          "lila",
+          "rosa",
+          "braun"
+        ],
+        "correct": 1,
+        "concept": "colors"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Lea",
+            "line": "Welche Farbe hat der Apfel?"
+          },
+          {
+            "speaker": "Max",
+            "line": "Der Apfel ___ rot.",
+            "isBlank": true
+          },
+          {
+            "speaker": "Lea",
+            "line": "Genau!"
+          }
+        ],
+        "options": [
+          "ist",
+          "hat",
+          "bin",
+          "sind"
+        ],
+        "correct": 0,
+        "hint": "We're saying the apple IS red. Which verb?",
+        "concept": "color-sentences"
+      }
+    ]
+  },
+  {
+    "id": "a1-5",
+    "number": 5,
+    "level": "A1",
+    "title": "Die Woche",
+    "subtitle": "Days of the week and time words",
+    "description": "Learn the days of the week and how to talk about today, tomorrow, and yesterday.",
+    "grammar": [
+      {
+        "heading": "The days of the week",
+        "body": "German and English share roots here. Most day names will feel familiar, though the spelling is different. All days are masculine (der), but in everyday use you'll often see them without articles.",
+        "examples": [
+          {
+            "de": "Montag",
+            "en": "Monday"
+          },
+          {
+            "de": "Dienstag",
+            "en": "Tuesday"
+          },
+          {
+            "de": "Mittwoch",
+            "en": "Wednesday (literally: \"mid-week\")"
+          },
+          {
+            "de": "Donnerstag",
+            "en": "Thursday"
+          },
+          {
+            "de": "Freitag",
+            "en": "Friday"
+          },
+          {
+            "de": "Samstag",
+            "en": "Saturday"
+          },
+          {
+            "de": "Sonntag",
+            "en": "Sunday"
+          }
+        ],
+        "tip": "Fun fact: Mittwoch literally means 'mid-week'. The other days use old Germanic god names, just like Thursday (Thor's day) in English."
+      },
+      {
+        "heading": "Weekday vs. weekend",
+        "body": "Two useful words for talking about time chunks.",
+        "examples": [
+          {
+            "de": "die Woche",
+            "en": "the week"
+          },
+          {
+            "de": "das Wochenende",
+            "en": "the weekend"
+          },
+          {
+            "de": "der Wochentag",
+            "en": "the weekday"
+          },
+          {
+            "de": "Am Wochenende",
+            "en": "On the weekend"
+          }
+        ]
+      },
+      {
+        "heading": "Saying \"on Monday\" with \"am\"",
+        "body": "To say something happens on a specific day, German uses the little word 'am' in front of the day. 'Am Montag' means 'on Monday'.",
+        "examples": [
+          {
+            "de": "Am Montag",
+            "en": "On Monday"
+          },
+          {
+            "de": "Am Freitag",
+            "en": "On Friday"
+          },
+          {
+            "de": "Am Samstag",
+            "en": "On Saturday"
+          },
+          {
+            "de": "Am Wochenende",
+            "en": "On the weekend"
+          },
+          {
+            "de": "Ich habe am Montag Mathe.",
+            "en": "I have math on Monday."
+          }
+        ],
+        "tip": "'am' is short for 'an dem' (at the). Just remember: day of week = 'am' + day."
+      },
+      {
+        "heading": "Today, tomorrow, yesterday",
+        "body": "Three time words you'll use constantly. Learn them together.",
+        "examples": [
+          {
+            "de": "heute",
+            "en": "today"
+          },
+          {
+            "de": "morgen",
+            "en": "tomorrow"
+          },
+          {
+            "de": "gestern",
+            "en": "yesterday"
+          },
+          {
+            "de": "heute Abend",
+            "en": "this evening / tonight"
+          },
+          {
+            "de": "heute Morgen",
+            "en": "this morning"
+          }
+        ],
+        "tip": "Careful: 'Morgen' with a capital M means 'morning'. Lowercase 'morgen' means 'tomorrow'."
+      },
+      {
+        "heading": "Asking \"what day is it today?\"",
+        "body": "Useful everyday question.",
+        "examples": [
+          {
+            "de": "Welcher Tag ist heute?",
+            "en": "What day is today?"
+          },
+          {
+            "de": "Heute ist Montag.",
+            "en": "Today is Monday."
+          },
+          {
+            "de": "Morgen ist Dienstag.",
+            "en": "Tomorrow is Tuesday."
+          },
+          {
+            "de": "Gestern war Sonntag.",
+            "en": "Yesterday was Sunday."
+          }
+        ],
+        "tip": "'war' = was (past tense of sein). You'll learn more past tense later."
+      },
+      {
+        "heading": "Ready?",
+        "body": "Ten exercises on days of the week and time words. Auf geht's!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "What day is \"Freitag\"?",
+        "options": [
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "correct": 1,
+        "concept": "days-week"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match the days:",
+        "leftHeader": "Deutsch",
+        "rightHeader": "English",
+        "pairs": [
+          {
+            "left": "Montag",
+            "right": "Monday"
+          },
+          {
+            "left": "Mittwoch",
+            "right": "Wednesday"
+          },
+          {
+            "left": "Samstag",
+            "right": "Saturday"
+          },
+          {
+            "left": "Sonntag",
+            "right": "Sunday"
+          }
+        ],
+        "concept": "days-week"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Heute ist",
+        "sentenceAfter": ".",
+        "options": [
+          "Dienstag",
+          "Dienst",
+          "Tuesday",
+          "Dientag"
+        ],
+        "correct": 0,
+        "hint": "Which is the correct German spelling of Tuesday?",
+        "concept": "days-week"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "What does \"gestern\" mean?",
+        "options": [
+          "tomorrow",
+          "today",
+          "yesterday",
+          "morning"
+        ],
+        "correct": 2,
+        "concept": "time-words"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick what you hear:",
+        "audio": "Am Samstag.",
+        "options": [
+          {
+            "text": "Am Samstag",
+            "translation": "On Saturday"
+          },
+          {
+            "text": "Am Sonntag",
+            "translation": "On Sunday"
+          },
+          {
+            "text": "Am Montag",
+            "translation": "On Monday"
+          },
+          {
+            "text": "Am Freitag",
+            "translation": "On Friday"
+          }
+        ],
+        "correct": 0,
+        "concept": "am-prep"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Morgen ist Mittwoch.",
+        "wordBank": [
+          "Morning",
+          "Tomorrow",
+          "Today",
+          "is",
+          "Wednesday",
+          "Tuesday",
+          "Thursday"
+        ],
+        "correct": [
+          "Tomorrow",
+          "is",
+          "Wednesday"
+        ],
+        "hint": "Lowercase \"morgen\" means tomorrow here.",
+        "concept": "time-words"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German:",
+        "english": "I have English on Friday.",
+        "wordBank": [
+          "Ich",
+          "habe",
+          "am",
+          "Freitag",
+          "Montag",
+          "Englisch",
+          "Deutsch",
+          "ist"
+        ],
+        "correct": [
+          "Ich",
+          "habe",
+          "am",
+          "Freitag",
+          "Englisch"
+        ],
+        "hint": "Don't forget \"am\" before the day!",
+        "concept": "am-prep"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which day is NOT a weekend day?",
+        "options": [
+          "Samstag",
+          "Sonntag",
+          "Donnerstag",
+          "Wochenende"
+        ],
+        "correct": 2,
+        "concept": "days-week"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Ich habe",
+        "sentenceAfter": "Mathe.",
+        "options": [
+          "am Montag",
+          "Montag",
+          "in Montag",
+          "bei Montag"
+        ],
+        "correct": 0,
+        "hint": "To say \"on Monday\", use \"am\" + day.",
+        "concept": "am-prep"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "line": "Welcher Tag ist heute?"
+          },
+          {
+            "speaker": "Mia",
+            "line": "Heute ___ Donnerstag.",
+            "isBlank": true
+          },
+          {
+            "speaker": "Ben",
+            "line": "Ah, stimmt!"
+          }
+        ],
+        "options": [
+          "ist",
+          "bin",
+          "sind",
+          "bist"
+        ],
+        "correct": 0,
+        "hint": "\"Heute\" (today) takes which form of sein?",
+        "concept": "time-words"
+      }
+    ]
+  },
+  {
+    "id": "a1-6",
+    "number": 6,
+    "level": "A1",
+    "title": "Haben",
+    "subtitle": "The verb \"to have\" and saying \"a/an\"",
+    "description": "Learn haben (to have), another essential verb, plus how to say 'a' or 'an' in German.",
+    "grammar": [
+      {
+        "heading": "Meet haben (to have)",
+        "body": "After sein, haben is the second most important verb in German. You'll use it constantly: 'I have a sister', 'I have English today', 'I have hunger' (that's how you say 'I'm hungry' in German!).",
+        "examples": [
+          {
+            "de": "ich habe",
+            "en": "I have"
+          },
+          {
+            "de": "du hast",
+            "en": "you have (casual)"
+          },
+          {
+            "de": "er / sie / es hat",
+            "en": "he / she / it has"
+          },
+          {
+            "de": "wir haben",
+            "en": "we have"
+          },
+          {
+            "de": "ihr habt",
+            "en": "y'all have"
+          },
+          {
+            "de": "sie / Sie haben",
+            "en": "they / You (formal) have"
+          }
+        ],
+        "tip": "habe, hast, hat, haben, habt, haben. Normal verb pattern: -e, -st, -t, -en, -t, -en."
+      },
+      {
+        "heading": "Saying \"a\" or \"an\" with ein/eine",
+        "body": "English says 'a' or 'an' (a book, an apple). German has two forms: ein and eine. Same rule as mein/meine from Lesson 3: gender tells you.",
+        "examples": [
+          {
+            "de": "ein Bruder",
+            "en": "a brother (masculine → ein)"
+          },
+          {
+            "de": "ein Buch",
+            "en": "a book (neuter → ein)"
+          },
+          {
+            "de": "ein Auto",
+            "en": "a car (neuter → ein)"
+          },
+          {
+            "de": "eine Schwester",
+            "en": "a sister (feminine → eine)"
+          },
+          {
+            "de": "eine Blume",
+            "en": "a flower (feminine → eine)"
+          }
+        ],
+        "tip": "If you remember the article pattern: der/das → ein, die → eine. Same rule as mein/meine."
+      },
+      {
+        "heading": "Putting haben + ein/eine together",
+        "body": "Now you can say you HAVE things. Small wrinkle: for masculine nouns as the object of haben, 'ein' becomes 'einen'.",
+        "examples": [
+          {
+            "de": "Ich habe einen Bruder.",
+            "en": "I have a brother. (masculine → einen)"
+          },
+          {
+            "de": "Ich habe eine Schwester.",
+            "en": "I have a sister. (feminine → eine)"
+          },
+          {
+            "de": "Ich habe ein Buch.",
+            "en": "I have a book. (neuter → ein)"
+          },
+          {
+            "de": "Du hast einen Ball.",
+            "en": "You have a ball."
+          },
+          {
+            "de": "Sie hat eine Blume.",
+            "en": "She has a flower."
+          }
+        ],
+        "tip": "Only masculine changes (ein → einen). Feminine (eine) and neuter (ein) stay the same."
+      },
+      {
+        "heading": "Useful haben idioms",
+        "body": "German uses haben where English uses 'be'. Memorize as phrases.",
+        "examples": [
+          {
+            "de": "Ich habe Hunger.",
+            "en": "I'm hungry. (literally: I have hunger)"
+          },
+          {
+            "de": "Ich habe Durst.",
+            "en": "I'm thirsty. (literally: I have thirst)"
+          },
+          {
+            "de": "Ich habe Zeit.",
+            "en": "I have time."
+          },
+          {
+            "de": "Er hat Glück.",
+            "en": "He's lucky. (literally: he has luck)"
+          }
+        ]
+      },
+      {
+        "heading": "Asking \"do you have...?\"",
+        "body": "To ask a yes/no question, just flip the verb to the front. That's it!",
+        "examples": [
+          {
+            "de": "Du hast einen Bruder.",
+            "en": "You have a brother. (statement)"
+          },
+          {
+            "de": "Hast du einen Bruder?",
+            "en": "Do you have a brother? (question)"
+          },
+          {
+            "de": "Hast du Hunger?",
+            "en": "Are you hungry?"
+          },
+          {
+            "de": "Haben Sie Zeit?",
+            "en": "Do you have time? (formal)"
+          }
+        ],
+        "tip": "Super easy rule: flip the verb. 'Du hast' becomes 'Hast du?'. No need for 'do' like in English."
+      },
+      {
+        "heading": "Ready?",
+        "body": "Ten exercises with haben, ein/eine, and question-flipping. Viel Erfolg!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Ich",
+        "sentenceAfter": "einen Bruder.",
+        "options": [
+          "habe",
+          "hast",
+          "hat",
+          "haben"
+        ],
+        "correct": 0,
+        "hint": "\"Ich\" takes which form of haben?",
+        "concept": "haben"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Du",
+        "sentenceAfter": "eine Schwester.",
+        "options": [
+          "habe",
+          "hast",
+          "hat",
+          "habt"
+        ],
+        "correct": 1,
+        "hint": "\"Du\" takes which form of haben?",
+        "concept": "haben"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "What does \"Ich habe Hunger\" mean?",
+        "options": [
+          "I have hungry",
+          "I am hungry",
+          "I want food",
+          "I like food"
+        ],
+        "correct": 1,
+        "explanation": "German says \"I have hunger\" where English says \"I am hungry\".",
+        "concept": "haben-idioms"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match each pronoun to its form of \"haben\":",
+        "leftHeader": "Pronoun",
+        "rightHeader": "Form",
+        "pairs": [
+          {
+            "left": "ich",
+            "right": "habe"
+          },
+          {
+            "left": "du",
+            "right": "hast"
+          },
+          {
+            "left": "er",
+            "right": "hat"
+          },
+          {
+            "left": "wir",
+            "right": "haben"
+          }
+        ],
+        "concept": "haben"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Which article fits?",
+        "sentenceBefore": "Ich habe",
+        "sentenceAfter": "Buch.",
+        "options": [
+          "ein",
+          "eine",
+          "einen",
+          "der"
+        ],
+        "correct": 0,
+        "hint": "Buch is neuter (das Buch). Neuter stays \"ein\".",
+        "concept": "ein-eine"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Sie hat eine Blume.",
+        "wordBank": [
+          "She",
+          "He",
+          "has",
+          "is",
+          "a",
+          "flower",
+          "the",
+          "sister"
+        ],
+        "correct": [
+          "She",
+          "has",
+          "a",
+          "flower"
+        ],
+        "concept": "haben"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German:",
+        "english": "I have a sister.",
+        "wordBank": [
+          "Ich",
+          "habe",
+          "eine",
+          "ein",
+          "Schwester",
+          "Bruder",
+          "bin",
+          "hat"
+        ],
+        "correct": [
+          "Ich",
+          "habe",
+          "eine",
+          "Schwester"
+        ],
+        "hint": "Schwester is feminine (die Schwester), so \"a\" = eine.",
+        "concept": "haben"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick what you hear:",
+        "audio": "Hast du Zeit?",
+        "options": [
+          {
+            "text": "Hast du Zeit?",
+            "translation": "Do you have time?"
+          },
+          {
+            "text": "Hast du Hunger?",
+            "translation": "Are you hungry?"
+          },
+          {
+            "text": "Hast du Durst?",
+            "translation": "Are you thirsty?"
+          },
+          {
+            "text": "Hast du Glück?",
+            "translation": "Are you lucky?"
+          }
+        ],
+        "correct": 0,
+        "concept": "haben"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which sentence means \"Do you have a brother?\"",
+        "options": [
+          "Du hast einen Bruder.",
+          "Hast du einen Bruder?",
+          "Ich habe einen Bruder.",
+          "Er hat einen Bruder."
+        ],
+        "correct": 1,
+        "explanation": "To make a question, flip the verb to the front: \"Du hast\" → \"Hast du?\"",
+        "concept": "haben"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "line": "Hast du Geschwister?"
+          },
+          {
+            "speaker": "Ben",
+            "line": "Ja, ich ___ einen Bruder.",
+            "isBlank": true
+          },
+          {
+            "speaker": "Anna",
+            "line": "Cool!"
+          }
+        ],
+        "options": [
+          "habe",
+          "hast",
+          "hat",
+          "bin"
+        ],
+        "correct": 0,
+        "hint": "\"Ich\" takes which form of haben?",
+        "concept": "haben"
+      }
+    ]
+  },
+  {
+    "id": "a1-7",
+    "number": 7,
+    "level": "A1",
+    "title": "In der Schule",
+    "subtitle": "School subjects, stuff, and opinions",
+    "description": "Talk about school: subjects, things in your bag, and what you think of it all.",
+    "grammar": [
+      {
+        "heading": "School subjects",
+        "body": "Most German school subjects are recognizable from English. Useful because you can mention them in daily conversation.",
+        "examples": [
+          {
+            "de": "Mathe",
+            "en": "math"
+          },
+          {
+            "de": "Deutsch",
+            "en": "German (the subject)"
+          },
+          {
+            "de": "Englisch",
+            "en": "English"
+          },
+          {
+            "de": "Geschichte",
+            "en": "history"
+          },
+          {
+            "de": "Kunst",
+            "en": "art"
+          },
+          {
+            "de": "Sport",
+            "en": "P.E. / sports"
+          },
+          {
+            "de": "Musik",
+            "en": "music"
+          },
+          {
+            "de": "Biologie",
+            "en": "biology"
+          },
+          {
+            "de": "Physik",
+            "en": "physics"
+          },
+          {
+            "de": "Erdkunde",
+            "en": "geography"
+          }
+        ],
+        "tip": "Subject names are usually used without an article. Just 'Ich habe Mathe', not 'Ich habe die Mathe'."
+      },
+      {
+        "heading": "Talking about your schedule",
+        "body": "Combine days from Lesson 5 with haben from Lesson 6 and subject names. You can describe a whole school week now.",
+        "examples": [
+          {
+            "de": "Ich habe am Montag Mathe.",
+            "en": "I have math on Monday."
+          },
+          {
+            "de": "Am Dienstag habe ich Englisch.",
+            "en": "On Tuesday I have English."
+          },
+          {
+            "de": "Am Freitag habe ich Sport.",
+            "en": "On Friday I have P.E."
+          },
+          {
+            "de": "Was hast du am Mittwoch?",
+            "en": "What do you have on Wednesday?"
+          }
+        ],
+        "tip": "German word order: if you start with 'Am Montag', the verb still goes second. 'Am Montag habe ich Mathe', not 'Am Montag ich habe Mathe'."
+      },
+      {
+        "heading": "School things",
+        "body": "Stuff you carry around in school. Article + noun, always together.",
+        "examples": [
+          {
+            "de": "das Buch",
+            "en": "the book"
+          },
+          {
+            "de": "das Heft",
+            "en": "the notebook"
+          },
+          {
+            "de": "der Stift",
+            "en": "the pen"
+          },
+          {
+            "de": "der Bleistift",
+            "en": "the pencil"
+          },
+          {
+            "de": "der Rucksack",
+            "en": "the backpack"
+          },
+          {
+            "de": "die Tasche",
+            "en": "the bag"
+          },
+          {
+            "de": "der Lehrer",
+            "en": "the (male) teacher"
+          },
+          {
+            "de": "die Lehrerin",
+            "en": "the (female) teacher"
+          }
+        ],
+        "tip": "Neat pattern: -in at the end of a job word usually makes it female. Lehrer → Lehrerin."
+      },
+      {
+        "heading": "My favorite subject",
+        "body": "'Lieblings-' from Lesson 4 works the same way here.",
+        "examples": [
+          {
+            "de": "Mein Lieblingsfach ist Mathe.",
+            "en": "My favorite subject is math."
+          },
+          {
+            "de": "Was ist dein Lieblingsfach?",
+            "en": "What is your favorite subject?"
+          },
+          {
+            "de": "das Fach",
+            "en": "the subject (school subject)"
+          }
+        ],
+        "tip": "Fach is neuter (das Fach), so 'my favorite subject' uses 'mein' (not 'meine')."
+      },
+      {
+        "heading": "Opinions: \"Wie findest du...?\"",
+        "body": "Literally 'How do you find...?', but means 'What do you think of...?'. Super common question.",
+        "examples": [
+          {
+            "de": "Wie findest du Mathe?",
+            "en": "What do you think of math?"
+          },
+          {
+            "de": "Ich finde Mathe gut.",
+            "en": "I think math is good."
+          },
+          {
+            "de": "Ich finde Deutsch interessant.",
+            "en": "I think German is interesting."
+          },
+          {
+            "de": "Ich finde Sport langweilig.",
+            "en": "I think P.E. is boring."
+          },
+          {
+            "de": "Ich finde Kunst super.",
+            "en": "I think art is great."
+          }
+        ],
+        "tip": "Opinion words: gut (good), schlecht (bad), toll (awesome), langweilig (boring), interessant (interesting), einfach (easy), schwer (hard)."
+      },
+      {
+        "heading": "Ready?",
+        "body": "Ten exercises on school vocabulary, schedules, and opinions. Let's go!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "What does \"Mathe\" mean?",
+        "options": [
+          "music",
+          "math",
+          "German",
+          "art"
+        ],
+        "correct": 1,
+        "concept": "school-subjects"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match the subjects:",
+        "leftHeader": "Deutsch",
+        "rightHeader": "English",
+        "pairs": [
+          {
+            "left": "Kunst",
+            "right": "art"
+          },
+          {
+            "left": "Sport",
+            "right": "P.E."
+          },
+          {
+            "left": "Musik",
+            "right": "music"
+          },
+          {
+            "left": "Geschichte",
+            "right": "history"
+          }
+        ],
+        "concept": "school-subjects"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "What is \"der Rucksack\"?",
+        "options": [
+          "the book",
+          "the notebook",
+          "the backpack",
+          "the pen"
+        ],
+        "correct": 2,
+        "concept": "school-vocab"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Ich habe",
+        "sentenceAfter": "Englisch.",
+        "options": [
+          "am Montag",
+          "Montag",
+          "am Montags",
+          "in Montag"
+        ],
+        "correct": 0,
+        "hint": "To say \"on Monday\", remember the \"am\" from Lesson 5.",
+        "concept": "school-schedule"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Mein Lieblingsfach ist Musik.",
+        "wordBank": [
+          "My",
+          "favorite",
+          "subject",
+          "color",
+          "is",
+          "music",
+          "math",
+          "art"
+        ],
+        "correct": [
+          "My",
+          "favorite",
+          "subject",
+          "is",
+          "music"
+        ],
+        "concept": "school-subjects"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German:",
+        "english": "I think history is interesting.",
+        "wordBank": [
+          "Ich",
+          "finde",
+          "Geschichte",
+          "Kunst",
+          "interessant",
+          "langweilig",
+          "gut",
+          "ist"
+        ],
+        "correct": [
+          "Ich",
+          "finde",
+          "Geschichte",
+          "interessant"
+        ],
+        "hint": "Pattern: Ich finde + subject + opinion word.",
+        "concept": "school-opinions"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick what you hear:",
+        "audio": "Ich finde Mathe schwer.",
+        "options": [
+          {
+            "text": "Ich finde Mathe schwer.",
+            "translation": "I think math is hard."
+          },
+          {
+            "text": "Ich finde Mathe einfach.",
+            "translation": "I think math is easy."
+          },
+          {
+            "text": "Ich finde Mathe toll.",
+            "translation": "I think math is great."
+          },
+          {
+            "text": "Ich finde Mathe gut.",
+            "translation": "I think math is good."
+          }
+        ],
+        "correct": 0,
+        "concept": "school-opinions"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which word means \"boring\"?",
+        "options": [
+          "interessant",
+          "langweilig",
+          "toll",
+          "einfach"
+        ],
+        "correct": 1,
+        "concept": "school-opinions"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Which is the correct article?",
+        "sentenceBefore": "Ich habe",
+        "sentenceAfter": "Heft.",
+        "options": [
+          "ein",
+          "eine",
+          "einen",
+          "der"
+        ],
+        "correct": 0,
+        "hint": "Heft is neuter (das Heft). Neuter takes \"ein\".",
+        "concept": "school-vocab"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Lea",
+            "line": "Was ist dein Lieblingsfach?"
+          },
+          {
+            "speaker": "Max",
+            "line": "Mein Lieblingsfach ___ Kunst. Und du?",
+            "isBlank": true
+          },
+          {
+            "speaker": "Lea",
+            "line": "Ich mag Sport am liebsten!"
+          }
+        ],
+        "options": [
+          "ist",
+          "hat",
+          "bin",
+          "habe"
+        ],
+        "correct": 0,
+        "hint": "Which verb goes with \"mein Lieblingsfach\"?",
+        "concept": "school-subjects"
+      }
+    ]
+  },
+  {
+    "id": "a1-8",
+    "number": 8,
+    "level": "A1",
+    "title": "Essen & Trinken",
+    "subtitle": "Food, drinks, and what you like",
+    "description": "Learn food and drink words and use the verb mögen to say what you like.",
+    "grammar": [
+      {
+        "heading": "Food basics",
+        "body": "Here are some everyday foods. A lot of them sound close to English because English borrowed many food words from German or they share Germanic roots.",
+        "examples": [
+          {
+            "de": "das Brot",
+            "en": "the bread"
+          },
+          {
+            "de": "der Apfel",
+            "en": "the apple"
+          },
+          {
+            "de": "die Banane",
+            "en": "the banana"
+          },
+          {
+            "de": "das Ei",
+            "en": "the egg"
+          },
+          {
+            "de": "der Käse",
+            "en": "the cheese"
+          },
+          {
+            "de": "die Pizza",
+            "en": "the pizza"
+          },
+          {
+            "de": "die Schokolade",
+            "en": "the chocolate"
+          },
+          {
+            "de": "der Kuchen",
+            "en": "the cake"
+          },
+          {
+            "de": "die Nudeln",
+            "en": "the noodles / pasta (plural)"
+          }
+        ],
+        "tip": "Käse = cheese, Apfel = apple. See the similarities? Germanic cousins."
+      },
+      {
+        "heading": "Drinks",
+        "body": "Same pattern, now for drinks you can order or pour.",
+        "examples": [
+          {
+            "de": "das Wasser",
+            "en": "the water"
+          },
+          {
+            "de": "der Saft",
+            "en": "the juice"
+          },
+          {
+            "de": "die Milch",
+            "en": "the milk"
+          },
+          {
+            "de": "der Tee",
+            "en": "the tea"
+          },
+          {
+            "de": "der Kaffee",
+            "en": "the coffee"
+          },
+          {
+            "de": "die Limonade",
+            "en": "the soda / lemonade"
+          }
+        ],
+        "tip": "In Germany, 'Limonade' usually means a sweet sparkling drink, not just lemonade."
+      },
+      {
+        "heading": "The verb mögen (to like)",
+        "body": "mögen is how you say you like something. It's a bit irregular, so learn each form.",
+        "examples": [
+          {
+            "de": "ich mag",
+            "en": "I like"
+          },
+          {
+            "de": "du magst",
+            "en": "you like (casual)"
+          },
+          {
+            "de": "er / sie / es mag",
+            "en": "he / she / it likes"
+          },
+          {
+            "de": "wir mögen",
+            "en": "we like"
+          },
+          {
+            "de": "ihr mögt",
+            "en": "y'all like"
+          },
+          {
+            "de": "sie / Sie mögen",
+            "en": "they / You (formal) like"
+          }
+        ],
+        "tip": "Notice: 'ich' and 'er/sie/es' both use 'mag' (no -e, no -t). Just memorize."
+      },
+      {
+        "heading": "Using mögen with food",
+        "body": "Pattern: [person] + form of mögen + [food]. You don't usually need an article when talking about food you like in general.",
+        "examples": [
+          {
+            "de": "Ich mag Pizza.",
+            "en": "I like pizza."
+          },
+          {
+            "de": "Magst du Käse?",
+            "en": "Do you like cheese?"
+          },
+          {
+            "de": "Sie mag Schokolade.",
+            "en": "She likes chocolate."
+          },
+          {
+            "de": "Wir mögen Nudeln.",
+            "en": "We like noodles."
+          },
+          {
+            "de": "Ich mag keinen Kaffee.",
+            "en": "I don't like coffee."
+          }
+        ],
+        "tip": "'keinen/keine' means 'no/not a'. Works like ein/eine but negative. More in future lessons."
+      },
+      {
+        "heading": "Meals of the day",
+        "body": "Three daily meals.",
+        "examples": [
+          {
+            "de": "das Frühstück",
+            "en": "breakfast"
+          },
+          {
+            "de": "das Mittagessen",
+            "en": "lunch (literally: midday meal)"
+          },
+          {
+            "de": "das Abendessen",
+            "en": "dinner (literally: evening meal)"
+          },
+          {
+            "de": "Ich esse Frühstück um 7 Uhr.",
+            "en": "I eat breakfast at 7 o'clock."
+          }
+        ],
+        "tip": "'essen' (to eat): Ich esse, du isst, er isst, wir essen. The du/er form changes to 'isst' (irregular)."
+      },
+      {
+        "heading": "Ready?",
+        "body": "Ten exercises on food, drinks, and the verb mögen. Guten Appetit!",
+        "examples": []
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "What does \"der Käse\" mean?",
+        "options": [
+          "the bread",
+          "the cheese",
+          "the egg",
+          "the cake"
+        ],
+        "correct": 1,
+        "concept": "food-vocab"
+      },
+      {
+        "type": "match-pairs",
+        "prompt": "Match the food words:",
+        "leftHeader": "Deutsch",
+        "rightHeader": "English",
+        "pairs": [
+          {
+            "left": "Brot",
+            "right": "bread"
+          },
+          {
+            "left": "Apfel",
+            "right": "apple"
+          },
+          {
+            "left": "Schokolade",
+            "right": "chocolate"
+          },
+          {
+            "left": "Nudeln",
+            "right": "noodles"
+          }
+        ],
+        "concept": "food-vocab"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Ich",
+        "sentenceAfter": "Pizza.",
+        "options": [
+          "mag",
+          "magst",
+          "mögen",
+          "mögt"
+        ],
+        "correct": 0,
+        "hint": "\"Ich\" takes which form of mögen?",
+        "concept": "moegen"
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete the sentence:",
+        "sentenceBefore": "Du",
+        "sentenceAfter": "Schokolade.",
+        "options": [
+          "mag",
+          "magst",
+          "mögen",
+          "mögt"
+        ],
+        "correct": 1,
+        "hint": "\"Du\" takes which form of mögen?",
+        "concept": "moegen"
+      },
+      {
+        "type": "listen-choose",
+        "prompt": "Listen and pick what you hear:",
+        "audio": "Magst du Kaffee?",
+        "options": [
+          {
+            "text": "Magst du Kaffee?",
+            "translation": "Do you like coffee?"
+          },
+          {
+            "text": "Magst du Tee?",
+            "translation": "Do you like tea?"
+          },
+          {
+            "text": "Magst du Saft?",
+            "translation": "Do you like juice?"
+          },
+          {
+            "text": "Magst du Milch?",
+            "translation": "Do you like milk?"
+          }
+        ],
+        "correct": 0,
+        "concept": "drinks-vocab"
+      },
+      {
+        "type": "translate-de-en",
+        "prompt": "Translate to English:",
+        "german": "Sie mag keine Pizza.",
+        "wordBank": [
+          "She",
+          "He",
+          "likes",
+          "doesn't",
+          "like",
+          "pizza",
+          "cheese",
+          "is"
+        ],
+        "correct": [
+          "She",
+          "doesn't",
+          "like",
+          "pizza"
+        ],
+        "hint": "\"keine\" makes it negative.",
+        "concept": "moegen"
+      },
+      {
+        "type": "translate-en-de",
+        "prompt": "Translate to German:",
+        "english": "We like apples.",
+        "wordBank": [
+          "Wir",
+          "mögen",
+          "mag",
+          "Äpfel",
+          "Apfel",
+          "Pizza",
+          "ist",
+          "die"
+        ],
+        "correct": [
+          "Wir",
+          "mögen",
+          "Äpfel"
+        ],
+        "hint": "\"We\" takes which form of mögen? And Äpfel is the plural of Apfel.",
+        "concept": "moegen"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "What is \"das Frühstück\"?",
+        "options": [
+          "lunch",
+          "dinner",
+          "breakfast",
+          "snack"
+        ],
+        "correct": 2,
+        "concept": "meals"
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Which is a drink?",
+        "options": [
+          "der Käse",
+          "die Banane",
+          "der Saft",
+          "das Brot"
+        ],
+        "correct": 2,
+        "concept": "drinks-vocab"
+      },
+      {
+        "type": "complete-dialogue",
+        "prompt": "Complete the conversation:",
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "line": "Magst du Schokolade?"
+          },
+          {
+            "speaker": "Ben",
+            "line": "Ja, ich ___ Schokolade sehr gern!",
+            "isBlank": true
+          },
+          {
+            "speaker": "Anna",
+            "line": "Ich auch!"
+          }
+        ],
+        "options": [
+          "mag",
+          "magst",
+          "mögen",
+          "bin"
+        ],
+        "correct": 0,
+        "hint": "\"Ich\" takes which form of mögen?",
+        "concept": "moegen"
+      }
+    ]
+  }
+]
