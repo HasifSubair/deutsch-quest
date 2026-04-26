@@ -10,7 +10,7 @@ export async function generateLessonFromAPI(existingLessons, onStage) {
 
   onStage('Picking a topic that builds on what you know...')
 
-  const prompt = `You are creating the next lesson for a German learning app targeting a junior high school student (12-14 years old) on the A1 path toward Goethe B1.
+  const prompt = `You are creating the next lesson for a German learning app targeting a junior high school student (12-14 years old) on the A1 path toward B1 (CEFR).
 
 Lessons they've already completed:
 ${JSON.stringify(lessonSummaries, null, 2)}

@@ -1,6 +1,6 @@
 # DeutschQuest
 
-A German learning app that takes you from absolute beginner (A1) through to B1 on the Goethe track. Structured lessons cover grammar, vocabulary, and exercises — and once you finish the built-in content, Claude generates new lessons that pick up exactly where you left off. Includes **Sprachbad**, a free-conversation immersion mode where you practice real German with an AI partner.
+A German learning app that takes you from absolute beginner (A1) through to B1 on the CEFR track. Structured lessons cover grammar, vocabulary, and exercises — and once you finish the built-in content, Claude generates new lessons that pick up exactly where you left off. Includes **Sprachbad**, a free-conversation immersion mode where you practice real German with an AI partner.
 
 ## Screenshots
 

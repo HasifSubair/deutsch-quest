@@ -16,7 +16,7 @@ export default function HomeView({ lessons, progress, onStartLesson, onShowBadge
   return (
     <div className="max-w-2xl mx-auto px-4 sm:px-6 py-6 anim-rise">
       <div className="relative mb-6">
-        <div className="mb-1"><Stamp>A1 · Goethe B1 Track</Stamp></div>
+        <div className="mb-1"><Stamp>A1 · CEFR B1 Track</Stamp></div>
         <h1 className="font-display font-black text-4xl sm:text-5xl leading-[1.05]" style={{ color: C.ink }}>Willkommen!</h1>
         <p className="font-body text-base mt-2" style={{ color: C.inkSoft }}>
           Let's learn German, one <em className="font-display" style={{ color: C.red }}>echt</em> step at a time.
